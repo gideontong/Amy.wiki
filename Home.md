@@ -1,1 +1,1 @@
-Welcome to the Amy wiki!
+Welcome to the Amy wiki! The official homepage can be found [here](https://amyhelps.ml) and the docs can be found [here](https://github.com/gideontong/Amy/tree/master/docs). This page is not maintained.
